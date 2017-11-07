@@ -3,9 +3,13 @@ Welcome to the PokemonStadiumClone wiki!
 **Jolteon and Rapidash Movesets and Typing Breakdown**
 
 Jolteon- Electric Type. Ground type moves do 2x damage.
-HP-149/ATK-96/DEF-91/SPEED-161
+HP-149/ATK-140/DEF-91/SPEED-161
 MoveSet:
 * Swift. Normal Type Move. Max 20 uses. Power: 60. Accuracy: 100%
 * Quick Attack. Normal Type Move. Max 30 uses. Power: 40. Accuracy: 100%
 * Thundershock. Electric Type Move. Max 30 uses. Power: 40. Accuracy: 100%
 * Bite. Dark Type Move. Max 25 uses. Power: 60. Accuracy: 100%
+
+
+Rapidash- Fire Type. Water & Ground & Rock moves do 2x damage.
+HP-149/ATK-130/DEF-100/SPEED-135
