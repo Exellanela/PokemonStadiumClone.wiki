@@ -18,3 +18,5 @@ MoveSet:
 * Toxic. Poison Type Move. Max 15 uses. Power--. Accuracy: 90% (STATUS: Poisons the opponent).
 * Take Down. Normal Type Move. Max 15 uses. Power: 90. Accuracy: 85% (RECOIL DAMAGE: Pokemon that uses this move also takes a percentage of the damage dealt)
 * Ember. Fire Type Move. Max 25 uses. Power: 40. Accuracy: 100%
+
+![](https://cdn.bulbagarden.net/upload/4/47/DamageCalc.png)
