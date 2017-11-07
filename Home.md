@@ -29,3 +29,4 @@ MoveSet:
 * Ember. Fire Type Move. Max 25 uses. Power: 40. Accuracy: 100%
 
 ![](https://cdn.bulbagarden.net/upload/4/47/DamageCalc.png)
+![](http://i.imgur.com/fylyCdC.png)
