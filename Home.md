@@ -1,5 +1,14 @@
 Welcome to the PokemonStadiumClone wiki!
 
+
+***POKEMON WE'RE USING***
+* Jolteon [Electric]
+* Rapidash [Fire]
+* Venusaur [Grass]
+* Golem [Ground]
+* Snorlax [Normal]
+* Lapras [Water]
+
 **Jolteon and Rapidash Movesets and Typing Breakdown**
 
 Jolteon- Electric Type. Ground type moves do 2x damage.
