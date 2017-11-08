@@ -4,7 +4,7 @@ Welcome to the PokemonStadiumClone wiki!
 ***POKEMON WE'RE USING***
 * Jolteon [Electric]
 * Rapidash [Fire]
-* Venusaur [Grass]
+* Vileplume [Grass]
 * Golem [Ground]
 * Snorlax [Normal]
 * Lapras [Water]
@@ -27,6 +27,9 @@ MoveSet:
 * Toxic. Poison Type Move. Max 15 uses. Power--. Accuracy: 90% (STATUS: Poisons the opponent. A poisoned Pokémon will take damage equal to 1/16 of its maximum HP every turn, after it attacks, or at the end of the turn if it did not attack.)
 * Take Down. Normal Type Move. Max 15 uses. Power: 90. Accuracy: 85% (RECOIL DAMAGE: User receives 1/4 of damage dealt as recoil damage.)
 * Ember. Fire Type Move. Max 25 uses. Power: 40. Accuracy: 100%
+
+
+
 
 ![](https://cdn.bulbagarden.net/upload/4/47/DamageCalc.png)
 ![](http://i.imgur.com/fylyCdC.png)
