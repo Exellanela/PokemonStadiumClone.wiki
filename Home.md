@@ -1,5 +1,9 @@
 Welcome to the PokemonStadiumClone wiki!
 
+https://docs.google.com/a/nyu.edu/spreadsheets/d/1EpWXldcXrlRy4dUk-NqU-ftFV2Lp30w5iIflq2WwJ7A/edit?usp=sharing
+
+Google Spreadsheet with all Pokemon stats and moves and stuff
+
 
 ***POKEMON WE'RE USING***
 * Jolteon [Electric]
