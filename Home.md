@@ -5,7 +5,7 @@ Welcome to the PokemonStadiumClone wiki!
 * Jolteon [Electric]
 * Rapidash [Fire]
 * Vileplume [Grass]
-* Golem [Ground]
+* Golem [Rock]
 * Snorlax [Normal]
 * Lapras [Water]
 
