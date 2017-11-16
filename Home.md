@@ -36,4 +36,4 @@ MoveSet:
 
 
 ![](https://cdn.bulbagarden.net/upload/4/47/DamageCalc.png)
-![](http://i.imgur.com/fylyCdC.png)
+![](https://img.pokemondb.net/images/typechart-gen1.png)
