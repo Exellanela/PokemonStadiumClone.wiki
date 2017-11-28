@@ -4,6 +4,9 @@ https://docs.google.com/a/nyu.edu/spreadsheets/d/1EpWXldcXrlRy4dUk-NqU-ftFV2Lp30
 
 Google Spreadsheet with all Pokemon stats and moves and stuff
 
+Video of all Pokemon Stadium moves:
+https://www.youtube.com/watch?v=Dn5oyCQ3wUs&t=52s
+
 
 ***POKEMON WE'RE USING***
 * Jolteon [Electric]
